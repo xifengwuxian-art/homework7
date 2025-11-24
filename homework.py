@@ -1,6 +1,6 @@
 import cv2
 
-image = cv2.imread("input_image.jpg") 
+image = cv2.imread("C:/Users/xifen/Desktop/python/class7/example.jpg") 
 
 if image is None:
     print("Error: Image file not found =(")
